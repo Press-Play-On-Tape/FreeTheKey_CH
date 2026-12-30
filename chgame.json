@@ -1,0 +1,18 @@
+{
+  "id": "freethekey",
+  "title": "FREE THE KEY",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Slide the wooden blocks out of the way and get the key out of the temple. 40 puzzles, each with a target: the fewest moves it can be done in.",
+  "genre": "Puzzle",
+  "url": "https://github.com/Press-Play-On-Tape/FreeTheKey",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Move the cursor"},
+    {"control": "A + D-pad", "action": "Slide the block it is on"},
+    {"control": "B / START", "action": "The menu: undo, reset, levels, sound"},
+    {"control": "UP / DOWN", "action": "On the title: colour or grey"},
+    {"control": "SELECT", "action": "On the levels: clear them"},
+    {"control": "START (hold 3 s)", "action": "Back to the game menu"}
+  ]
+}

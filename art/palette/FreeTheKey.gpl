@@ -1,0 +1,20 @@
+GIMP Palette
+Name: FreeTheKey
+Columns: 4
+#
+  0   0   0	00 black
+255 255 255	01 white
+ 17  34  51	02 night
+ 34  51  85	03 dusk
+ 68  85 119	04 stone
+136 170 187	05 stone light
+ 68  17   0	06 wood dark
+153  68   0	07 wood shade
+204 119  51	08 wood
+255 187 102	09 wood light
+187 102   0	10 gold shade
+255 187   0	11 gold
+255 238 136	12 gold light
+204  34  51	13 red
+ 51 221 119	14 green
+255   0 255	15 clear
